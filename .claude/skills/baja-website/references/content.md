@@ -95,7 +95,7 @@ TGXX = 2024, TG19 = 2023, ...). Each competition is a column:
 - Six subteam cards (`icon-box`), linking to `team.html#<id>`: Drivetrain, Suspension, Frame, Brakes,
   Business, Transmission (Transmission replaced R&D in Oct 2026). Icons come from boxicons/icofont,
   which are already loaded; check a class exists in the vendor CSS before using it.
-- The recap video embed is the TG21 season recap, `youtube.com/embed/BZFN0cBk7Dg`. To identify a video,
+- The recap video embed is the TG22 season recap, `youtube.com/embed/6OL7hLBh2Jw` (swapped from TG21 in Dec 2026). To identify a video,
   use YouTube oEmbed (`https://www.youtube.com/oembed?url=…&format=json`) to get its real title; a
   commented-out link on the carousel was once mislabelled (it was TG19, not TG21).
 
